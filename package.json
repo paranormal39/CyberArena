@@ -1,0 +1,52 @@
+{
+  "name": "cs-tournament-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for Counter-Strike tournaments with Solana integration",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node start-tournament-system.js",
+    "api": "node src/index.js",
+    "dev": "concurrently \"npm run api\" \"npm run frontend\"",
+    "frontend": "cd frontend && npm run dev",
+    "install-deps": "npm install && cd frontend && npm install",
+    "go": "node start.js",
+    "demo": "node start-demo.js",
+    "build": "cd frontend && npm run build",
+    "test": "echo 'Tests not implemented yet'"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "tournament",
+    "counter-strike",
+    "solana",
+    "gaming",
+    "elizaos"
+  ],
+  "author": "Tournament Bot Team",
+  "license": "MIT",
+  "dependencies": {
+    "@elizaos/core": "^0.1.7",
+    "@elizaos/plugin-solana": "^0.1.7",
+    "@solana/web3.js": "^1.98.4",
+    "amqplib": "^0.10.9",
+    "axios": "^1.6.2",
+    "bs58": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "form-data": "^4.0.4",
+    "node-fetch": "^3.3.2",
+    "sharp": "^0.34.4",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.1",
+    "whatwg-url": "^15.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
